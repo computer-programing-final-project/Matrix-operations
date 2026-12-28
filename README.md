@@ -17,7 +17,7 @@ single-line matrix format.
 - Input and dimension validation
 - Matrices up to 100 x 100
 
--Students
+Students:
 -Omar Hatem Emam 2500474
 -Hassan Wael Mahmoud Elmor 2500246
 -Omar Mahmoud Ahmed Araby 2500539
