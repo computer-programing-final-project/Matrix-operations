@@ -17,13 +17,13 @@ single-line matrix format.
 - Input and dimension validation
 - Matrices up to 100 x 100
 
-Students
-Omar Hatem Emam 2500474
-Hassan Wael Mahmoud Elmor 2500246
-Omar Mahmoud Ahmed Araby 2500539
-Mohammed Sayed AbdEllatef 2500770
-Ahmed Mohmed Hasan 2500079
-Abd El-Rahman Sheref Mohammad 2500351
+-Students
+-Omar Hatem Emam 2500474
+-Hassan Wael Mahmoud Elmor 2500246
+-Omar Mahmoud Ahmed Araby 2500539
+-Mohammed Sayed AbdEllatef 2500770
+-Ahmed Mohmed Hasan 2500079
+-Abd El-Rahman Sheref Mohammad 2500351
 
 ## Matrix and Complex Number Format
 
